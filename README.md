@@ -1,41 +1,46 @@
-# Bhagavad Gita : spirituality with ease.
+# Bhagavad Gita
 
-## App Features :
-- **All 18 Chapters**
-- **Audio for Verse and Translations**
-- **Get translations of 7 Translators**
-- **Get Commentary of 15 Commentators**
-- **Bookmark favourite Verses**
-- **Share Verse with family and friends**
+Read all 18 chapters of the Bhagavad Gita with Hindi and English translations, or listen to a verse and its translation.
 
-## Live Demo
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-Get_the_app-202124?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.practice.gita)
 
-Experience the Bhagavad Gita in action on Google Play: [https://play.google.com/store/apps/details?id=com.practice.gita](https://play.google.com/store/apps/details?id=com.practice.gita)
+## Reading a verse
 
-## Technology Stack
+Open **Today’s Verse** from Home to read it in full screen, or choose a chapter and verse. You can compare translations from seven translators and explore commentary from 15 writers.
 
-- **Android-App**:
-  - **Android (Kotlin)** – Native Android development using Jetpack Compose  
-  - **Jetpack Compose** – Declarative UI toolkit for clean, efficient layouts  
-  - **Coroutines** – Managing background tasks smoothly  
-  - **Koin** – Lightweight Dependency injection  
-  - **MVVM + Clean Architecture** – Ensures a scalable, maintainable, and test-friendly codebase  
-  - **Material Design** – Follows Google’s UI/UX guidelines for intuitive design  
-  - **Animations** – Enhances user experience with meaningful transitions and effects
-  - **Room Database** – For offline first approach and serving cached data on failure
-  - **Navigation-3** – Navigation between modules with Back-stack ownership
-  - **Jetpack-DataStore** – Flow based user preference saving
+Bookmark a verse to return to it later, or share it with family and friends. You can change the reading theme in Settings.
 
-- **Backend**:
-  - **Python** – Getting data from public data-sources and updating database
+## How the reader loads a verse
 
-- **Database & Cloud**:
-  - **Supabase** – Backend-as-a-service for Database, Single source of truth
- 
-## Screenshots  
+The app stores chapters, verses, translations and commentary in a local Room database. Once the text has loaded, you can return to it offline.
 
-<table>
-  <tr>
+```mermaid
+flowchart LR
+    A[Supabase] --> B[Repositories]
+    B <--> C[Room cache]
+    B --> D[Verse detail use case]
+    D --> E[ViewModel] --> F[Verse reader]
+```
+
+## Android development
+
+The app uses Kotlin, Jetpack Compose and Navigation 3. ViewModels manage screen state, Koin supplies dependencies and DataStore saves preferences. AdMob serves native ads with a banner fallback.
+
+## Testing and performance
+
+Tests cover chapter loading and the verse details shown in the reader. Jetpack Macrobenchmark measures how long the app takes to open.
+
+| Area | Tools |
+| --- | --- |
+| Screen tests | Roborazzi captures screenshots on Robolectric for visual comparisons. |
+| Test coverage | Kover reports which code the tests exercise. |
+| Startup and scrolling | Baseline Profiles precompile frequently used code. JankStats flags slow frames in debug builds. |
+| Debugging | LeakCanary detects memory leaks. |
+| Production monitoring | Firebase Crashlytics records crashes and handled errors. Firebase Performance Monitoring measures startup and network request times. |
+
+## Screenshots
+
+<table><tr>
     <td align="center"><img src="assets/play-store/screenshot_01.webp" width="250" alt="Bhagavad Gita Google Play screenshot 1"/></td>
     <td align="center"><img src="assets/play-store/screenshot_02.webp" width="250" alt="Bhagavad Gita Google Play screenshot 2"/></td>
     <td align="center"><img src="assets/play-store/screenshot_03.webp" width="250" alt="Bhagavad Gita Google Play screenshot 3"/></td>
