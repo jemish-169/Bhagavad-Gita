@@ -1,14 +1,22 @@
 # Bhagavad Gita
 
-Read all 18 chapters of the Bhagavad Gita with Hindi and English translations, or listen to a verse and its translation.
+<p align="center">
+  <img src="assets/play-store/feature_graphic.webp" width="760" alt="Bhagavad Gita in Sanskrit, Hindi and English"/>
+</p>
+
+Read all 18 chapters and 701 verses of the Bhagavad Gita in Sanskrit with Hindi and English translations, and listen to the recitation of each verse.
 
 [![Get it on Google Play](https://img.shields.io/badge/Google_Play-Get_the_app-202124?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.practice.gita)
 
 ## Reading a verse
 
-Open **Today’s Verse** from Home to read it in full screen, or choose a chapter and verse. You can compare translations from seven translators and explore commentary from 15 writers.
+Open **Today’s Verse** from Home to read it in full screen, or choose a chapter and verse. Each verse has its transliteration, English word meanings, translations from seven translators and commentary from 16 writers. Every chapter has a summary in Hindi and English.
 
-Bookmark a verse to return to it later, or share it with family and friends. You can change the reading theme in Settings.
+Bookmark a verse to return to it later, or share it as an image in one of five layouts. Choose light or dark mode in Settings, and pick the times for daily reminders.
+
+## Listening
+
+Play the Sanskrit recitation of a verse, or turn on auto-play to continue through the chapter. Audio streams over the internet.
 
 ## How the reader loads a verse
 
@@ -24,7 +32,7 @@ flowchart LR
 
 ## Android development
 
-The app uses Kotlin, Jetpack Compose and Navigation 3. ViewModels manage screen state, Koin supplies dependencies and DataStore saves preferences. AdMob serves native ads with a banner fallback.
+The app uses Kotlin, Jetpack Compose and Navigation 3. ViewModels manage screen state, Koin supplies dependencies and DataStore saves preferences. AdMob serves compact native image and video ads with a banner fallback.
 
 ## Testing and performance
 
@@ -40,17 +48,15 @@ Tests cover chapter loading and the verse details shown in the reader. Jetpack M
 
 ## Screenshots
 
-<table><tr>
-    <td align="center"><img src="assets/play-store/screenshot_01.webp" width="250" alt="Bhagavad Gita Google Play screenshot 1"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_02.webp" width="250" alt="Bhagavad Gita Google Play screenshot 2"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_03.webp" width="250" alt="Bhagavad Gita Google Play screenshot 3"/></td>
+<table>
+  <tr>
+    <td align="center"><img src="assets/play-store/screenshot_01.webp" width="250" alt="A verse in Sanskrit with its transliteration and translations"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_02.webp" width="250" alt="All 18 chapters and 701 verses"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_03.webp" width="250" alt="Hindi and English meanings, with 7 translations to compare"/></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/play-store/screenshot_04.webp" width="250" alt="Bhagavad Gita Google Play screenshot 4"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_05.webp" width="250" alt="Bhagavad Gita Google Play screenshot 5"/></td>
-    <td align="center"><img src="assets/play-store/screenshot_06.webp" width="250" alt="Bhagavad Gita Google Play screenshot 6"/></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/play-store/screenshot_07.webp" width="250" alt="Bhagavad Gita Google Play screenshot 7"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_04.webp" width="250" alt="Listen to each verse in Sanskrit"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_05.webp" width="250" alt="A verse for today on the Home screen"/></td>
+    <td align="center"><img src="assets/play-store/screenshot_06.webp" width="250" alt="Share a verse as an image in 5 layouts"/></td>
   </tr>
 </table>
